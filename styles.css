@@ -116,7 +116,7 @@ h1 .esp { color: var(--accent); font-style: italic; }
 .word-grid { list-style: none; padding: 0; margin: 0 0 2rem; display: grid; gap: .75rem; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
 .word-card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem 1rem; display: flex; flex-direction: column; gap: .45rem; }
 .pair { display: flex; align-items: baseline; flex-wrap: wrap; gap: .4rem; font-family: var(--serif); }
-.pair .latin { font-size: 1.05rem; letter-spacing: .06em; font-variant: small-caps; text-transform: lowercase; }
+.pair .latin { font-size: .95rem; letter-spacing: .08em; }
 .pair .arrow { color: var(--muted); }
 .pair .spanish { font-size: 1.35rem; font-style: italic; font-weight: 600; }
 .gloss { color: var(--muted); font-size: .85rem; margin: 0; }
