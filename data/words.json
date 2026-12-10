@@ -1,0 +1,279 @@
+{
+  "changes": [
+    {
+      "id": "diph-e",
+      "name": "Diphthongization of stressed ĕ",
+      "rule": "ĕ → ie",
+      "explanation": "Stressed short ĕ (and the Latin diphthong ae, which had merged with it) broke into the diphthong ie in Castilian, as in TERRA > tierra."
+    },
+    {
+      "id": "diph-o",
+      "name": "Diphthongization of stressed ŏ",
+      "rule": "ŏ → ue",
+      "explanation": "Stressed short ŏ became the diphthong ue (by way of uo) unless a following palatal sound blocked it, as in PORTA > puerta."
+    },
+    {
+      "id": "f-h",
+      "name": "Initial f- becomes h-",
+      "rule": "f- → h- (now silent)",
+      "explanation": "Word-initial f- weakened to an aspirated [h] that later fell silent but is still written h, as in FACERE > hacer, though it held on before ue and before r or l (fuego, frente)."
+    },
+    {
+      "id": "ct",
+      "name": "Palatalization of -ct-",
+      "rule": "-ct- → ch",
+      "explanation": "In the cluster -ct- the c weakened to a palatal glide (yod) that fused with the t to produce the affricate ch, as in NOCTEM > noche."
+    },
+    {
+      "id": "pl-cl-fl",
+      "name": "Palatalization of initial pl-, cl-, fl-",
+      "rule": "pl- / cl- / fl- → ll",
+      "explanation": "At the start of a word, the clusters pl-, cl- and fl- merged into the palatal lateral ll [ʎ], as in PLENUM > lleno."
+    },
+    {
+      "id": "lenition",
+      "name": "Lenition of intervocalic stops",
+      "rule": "p t k → b d g",
+      "explanation": "Voiceless stops between vowels (or between a vowel and r) became voiced, so p > b, t > d and k > g, as in VITA > vida."
+    },
+    {
+      "id": "li-j",
+      "name": "-li- and -c'l- become j",
+      "rule": "-li- / -c'l- → j [x]",
+      "explanation": "The groups -li- and -c'l- (after an unstressed vowel dropped out) became palatal [ʎ], which shifted through [ʒ] and [ʃ] to the modern velar [x] spelled j, as in FILIUM > hijo."
+    },
+    {
+      "id": "au-o",
+      "name": "Monophthongization of au",
+      "rule": "au → o",
+      "explanation": "The Latin diphthong au simplified to the single vowel o, as in AURUM > oro."
+    }
+  ],
+  "words": [
+    {
+      "latin": "FOLIA",
+      "spanish": "hoja",
+      "gloss": "leaves → leaf",
+      "changes": ["f-h", "li-j"],
+      "highlights": { "f-h": ["F", "h"], "li-j": ["LI", "j"] },
+      "distractors": ["foja", "holla", "hueja"],
+      "note": "A neuter plural reread as a feminine singular; the yod from -li- blocked diphthongization of the stressed ŏ."
+    },
+    {
+      "latin": "PORTA",
+      "spanish": "puerta",
+      "gloss": "door",
+      "changes": ["diph-o"],
+      "highlights": { "diph-o": ["O", "ue"] },
+      "distractors": ["porta", "pierta", "porda"],
+      "note": "A textbook case: nothing palatal follows the stressed ŏ, so it diphthongizes freely."
+    },
+    {
+      "latin": "NOCTEM",
+      "spanish": "noche",
+      "gloss": "night",
+      "changes": ["ct"],
+      "highlights": { "ct": ["CT", "ch"] },
+      "distractors": ["nocte", "nueche", "noite"],
+      "note": "The yod from -ct- also blocked diphthongization of the stressed ŏ, which is why it isn't *nueche."
+    },
+    {
+      "latin": "FACERE",
+      "spanish": "hacer",
+      "gloss": "to do, make",
+      "changes": ["f-h"],
+      "highlights": { "f-h": ["F", "h"] },
+      "distractors": ["facer", "hager", "hacere"],
+      "note": "Stress shifted onto the ending (*facére), and final -e was later dropped after r."
+    },
+    {
+      "latin": "PLENUM",
+      "spanish": "lleno",
+      "gloss": "full",
+      "changes": ["pl-cl-fl"],
+      "highlights": { "pl-cl-fl": ["PL", "ll"] },
+      "distractors": ["pleno", "cheno", "llieno"],
+      "note": "Spanish also has pleno, a learned word borrowed later straight from Latin that skipped the change."
+    },
+    {
+      "latin": "CLAVEM",
+      "spanish": "llave",
+      "gloss": "key",
+      "changes": ["pl-cl-fl"],
+      "highlights": { "pl-cl-fl": ["CL", "ll"] },
+      "distractors": ["clave", "chave", "llabe"],
+      "note": "Clave ('code, key to a puzzle') is a learned doublet of the same Latin word."
+    },
+    {
+      "latin": "FLAMMA",
+      "spanish": "llama",
+      "gloss": "flame",
+      "changes": ["pl-cl-fl"],
+      "highlights": { "pl-cl-fl": ["FL", "ll"] },
+      "distractors": ["flama", "chama", "flamma"],
+      "note": "The double -mm- also simplified to a single m."
+    },
+    {
+      "latin": "LACTEM",
+      "spanish": "leche",
+      "gloss": "milk",
+      "changes": ["ct"],
+      "highlights": { "ct": ["CT", "ch"] },
+      "distractors": ["lacte", "leite", "lache"],
+      "note": "The yod from -ct- also raised the stressed a to e."
+    },
+    {
+      "latin": "OCTO",
+      "spanish": "ocho",
+      "gloss": "eight",
+      "changes": ["ct"],
+      "highlights": { "ct": ["CT", "ch"] },
+      "distractors": ["octo", "oito", "ogo"],
+      "note": "Portuguese oito preserves the earlier glide stage, before it fused with the t."
+    },
+    {
+      "latin": "FACTUM",
+      "spanish": "hecho",
+      "gloss": "done; a fact",
+      "changes": ["f-h", "ct"],
+      "highlights": { "f-h": ["F", "h"], "ct": ["CT", "ch"] },
+      "distractors": ["facto", "fecho", "hecto"],
+      "note": "As in leche, the yod raised a to e."
+    },
+    {
+      "latin": "LUPUM",
+      "spanish": "lobo",
+      "gloss": "wolf",
+      "changes": ["lenition"],
+      "highlights": { "lenition": ["P", "b"] },
+      "distractors": ["lupo", "lopo", "lubo"],
+      "note": "The stressed short ŭ also lowered to o, and final -um became -o."
+    },
+    {
+      "latin": "VITA",
+      "spanish": "vida",
+      "gloss": "life",
+      "changes": ["lenition"],
+      "highlights": { "lenition": ["T", "d"] },
+      "distractors": ["vita", "bita", "vía"],
+      "note": "Between vowels the new d is pronounced as the soft fricative [ð]."
+    },
+    {
+      "latin": "FOCUM",
+      "spanish": "fuego",
+      "gloss": "hearth → fire",
+      "changes": ["diph-o", "lenition"],
+      "highlights": { "diph-o": ["O", "ue"], "lenition": ["C", "g"] },
+      "distractors": ["foco", "huego", "fuco"],
+      "note": "Initial f- survived here because it came before the diphthong ue; foco is a later learned borrowing."
+    },
+    {
+      "latin": "PETRA",
+      "spanish": "piedra",
+      "gloss": "stone",
+      "changes": ["diph-e", "lenition"],
+      "highlights": { "diph-e": ["E", "ie"], "lenition": ["T", "d"] },
+      "distractors": ["petra", "pedra", "pietra"],
+      "note": "Lenition applies here because the t sits between a vowel and r."
+    },
+    {
+      "latin": "TERRA",
+      "spanish": "tierra",
+      "gloss": "earth, land",
+      "changes": ["diph-e"],
+      "highlights": { "diph-e": ["E", "ie"] },
+      "distractors": ["terra", "tiera", "tuerra"],
+      "note": "The double rr survives as the trilled r of Spanish."
+    },
+    {
+      "latin": "FERRUM",
+      "spanish": "hierro",
+      "gloss": "iron",
+      "changes": ["f-h", "diph-e"],
+      "highlights": { "f-h": ["F", "h"], "diph-e": ["E", "ie"] },
+      "distractors": ["ferro", "fierro", "herro"],
+      "note": "Old Spanish fierro is still heard in parts of Latin America."
+    },
+    {
+      "latin": "FILIUM",
+      "spanish": "hijo",
+      "gloss": "son",
+      "changes": ["f-h", "li-j"],
+      "highlights": { "f-h": ["F", "h"], "li-j": ["LI", "j"] },
+      "distractors": ["filio", "hillo", "fijo"],
+      "note": "Old Spanish fijo shows the word before f- turned to h-."
+    },
+    {
+      "latin": "OCULUM",
+      "spanish": "ojo",
+      "gloss": "eye",
+      "changes": ["li-j"],
+      "highlights": { "li-j": ["CUL", "j"] },
+      "distractors": ["oculo", "ollo", "oclo"],
+      "note": "The unstressed u dropped (OC'LU), creating the c'l cluster, and the yod kept the stressed ŏ from diphthongizing."
+    },
+    {
+      "latin": "NOVUM",
+      "spanish": "nuevo",
+      "gloss": "new",
+      "changes": ["diph-o"],
+      "highlights": { "diph-o": ["O", "ue"] },
+      "distractors": ["novo", "nievo", "nuovo"],
+      "note": "Italian nuovo stops at the intermediate uo stage."
+    },
+    {
+      "latin": "CAELUM",
+      "spanish": "cielo",
+      "gloss": "sky, heaven",
+      "changes": ["diph-e"],
+      "highlights": { "diph-e": ["AE", "ie"] },
+      "distractors": ["celo", "caelo", "cuelo"],
+      "note": "Spoken Latin had already merged ae with short ĕ, so it shared the ie outcome."
+    },
+    {
+      "latin": "CAUSA",
+      "spanish": "cosa",
+      "gloss": "cause → thing",
+      "changes": ["au-o"],
+      "highlights": { "au-o": ["AU", "o"] },
+      "distractors": ["causa", "cousa", "coza"],
+      "note": "Causa is a learned doublet that kept the Latin diphthong."
+    },
+    {
+      "latin": "AURUM",
+      "spanish": "oro",
+      "gloss": "gold",
+      "changes": ["au-o"],
+      "highlights": { "au-o": ["AU", "o"] },
+      "distractors": ["auro", "ouro", "uoro"],
+      "note": "Portuguese ouro preserves an intermediate stage of the same change."
+    },
+    {
+      "latin": "TAURUM",
+      "spanish": "toro",
+      "gloss": "bull",
+      "changes": ["au-o"],
+      "highlights": { "au-o": ["AU", "o"] },
+      "distractors": ["tauro", "touro", "tuoro"],
+      "note": "The zodiac sign Tauro is a learned form that kept au."
+    },
+    {
+      "latin": "SAPERE",
+      "spanish": "saber",
+      "gloss": "to taste → to know",
+      "changes": ["lenition"],
+      "highlights": { "lenition": ["P", "b"] },
+      "distractors": ["saper", "sapere", "zaber"],
+      "note": "As in hacer, final -e was lost after r."
+    },
+    {
+      "latin": "APICULA",
+      "spanish": "abeja",
+      "gloss": "little bee → bee",
+      "changes": ["lenition", "li-j"],
+      "highlights": { "lenition": ["P", "b"], "li-j": ["CUL", "j"] },
+      "distractors": ["apicula", "abecha", "abella"],
+      "note": "A Latin diminutive replaced the plain word APIS; it shows two changes at once."
+    }
+  ]
+}
