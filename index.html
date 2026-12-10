@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>From Latin to Spanish · Sound-Change Explorer</title>
+  <meta name="description" content="Explore and quiz yourself on the sound changes that turned Latin words into Spanish.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="eyebrow">Historical phonology</p>
+      <h1>From <span class="lat">Latin</span> to <span class="esp">Spanish</span></h1>
+      <p class="lede">See how sound changes turned Latin words into Spanish ones, then test yourself.</p>
+      <nav class="tabs" role="tablist" aria-label="Mode">
+        <button role="tab" id="tab-explore" aria-controls="panel-explore" aria-selected="true">Explore</button>
+        <button role="tab" id="tab-quiz" aria-controls="panel-quiz" aria-selected="false" tabindex="-1">Quiz</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <p id="load-error" class="error" hidden></p>
+
+    <section id="panel-explore" role="tabpanel" aria-labelledby="tab-explore">
+      <h2 class="visually-hidden">Explore sound changes</h2>
+      <div id="change-chips" class="chips" role="group" aria-label="Sound changes"></div>
+      <div id="change-info" class="change-info" aria-live="polite"></div>
+      <ul id="word-list" class="word-grid"></ul>
+    </section>
+
+    <section id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" hidden>
+      <h2 class="visually-hidden">Quiz</h2>
+      <div class="quiz-card">
+        <div class="quiz-meta">
+          <span id="quiz-progress"></span>
+          <span id="quiz-score"></span>
+        </div>
+        <div id="quiz-body"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap site-footer">
+    <p>Latin forms are cited in capitals, mostly in the accusative minus final -m. ĕ and ŏ mark short vowels.</p>
+  </footer>
+
+  <script src="app.js" defer></script>
+  <script src="quiz.js" defer></script>
+</body>
+</html>
